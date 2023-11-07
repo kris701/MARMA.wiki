@@ -1,7 +1,11 @@
 # Working Domains
-- [ ] Blocksworld
-- [ ] Childsnack
-- [ ] Childsnack
-- [ ] Childsnack
-- [ ] Childsnack
-- [ ] Childsnack
+- [x] Blocksworld
+- [ ] Childsnack (Not checked)
+- [x] Ferry
+- [ ] Floortile (Not checked)
+- [x] Miconic
+- [ ] Rovers (Not checked)
+- [ ] Satellite (Not checked)
+- [ ] Sokoban (Not checked)
+- [ ] Spanner (Not checked)
+- [ ] Transport (Not checked)

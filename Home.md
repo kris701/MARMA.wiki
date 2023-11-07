@@ -6,8 +6,8 @@
 - [ ] Floortile
     - Something fast downward not working. "missing magic operator"
 - [x] Miconic
-- [x] Rovers
-- [ ] Satellite (Not checked)
+- [ ] Rovers (Prob works, but solution given is empty)
+- [ ] Satellite (Prob works, but solution given is empty)
 - [ ] Sokoban (Not checked)
 - [ ] Spanner (Not checked)
 - [ ] Transport (Not checked)

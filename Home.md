@@ -1,6 +1,7 @@
 # Working Domains
 - [x] Blocksworld
-- [ ] Childsnack (Not checked)
+- [ ] Childsnack
+    - No macros generated
 - [x] Ferry
 - [ ] Floortile (Not checked)
 - [x] Miconic

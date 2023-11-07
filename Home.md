@@ -3,9 +3,10 @@
 - [ ] Childsnack
     - No macros generated
 - [x] Ferry
-- [ ] Floortile (Not checked)
+- [ ] Floortile
+    - Something fast downward not working. "missing magic operator"
 - [x] Miconic
-- [ ] Rovers (Not checked)
+- [x] Rovers
 - [ ] Satellite (Not checked)
 - [ ] Sokoban (Not checked)
 - [ ] Spanner (Not checked)

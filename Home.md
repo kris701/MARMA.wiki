@@ -5,8 +5,8 @@
 - [x] Ferry
 - [X] Floortile
 - [x] Miconic
-- [X] Rovers (Prob works, but solution given is empty)
-- [X] Satellite (Prob works, but solution given is empty)
+- [X] Rovers
+- [X] Satellite
 - [ ] Sokoban (Not checked)
 - [ ] Spanner (Not checked)
 - [ ] Transport (Not checked)

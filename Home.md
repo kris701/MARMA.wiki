@@ -3,11 +3,10 @@
 - [ ] Childsnack
     - No macros generated
 - [x] Ferry
-- [ ] Floortile
-    - Something fast downward not working. "missing magic operator"
+- [X] Floortile
 - [x] Miconic
-- [ ] Rovers (Prob works, but solution given is empty)
-- [ ] Satellite (Prob works, but solution given is empty)
+- [X] Rovers (Prob works, but solution given is empty)
+- [X] Satellite (Prob works, but solution given is empty)
 - [ ] Sokoban (Not checked)
 - [ ] Spanner (Not checked)
 - [ ] Transport (Not checked)

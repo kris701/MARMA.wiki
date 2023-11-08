@@ -7,6 +7,6 @@
 - [x] Miconic
 - [X] Rovers
 - [X] Satellite
-- [ ] Sokoban (Not checked)
+- [X] Sokoban
 - [ ] Spanner (Not checked)
 - [ ] Transport (Not checked)

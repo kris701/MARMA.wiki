@@ -1,12 +1,13 @@
 # Result Format
 ## Header
-name, domain, problem, solved, out_of_memory, out_of_time, other_crash, memory_used, total_time, search_time, translation_time, reconstruction_time, reconstruction_time, plan_length, meta_plan_length, used_meta_actions, found_replacements, generated_replacements
+name, domain, problem, solved, valid_solution, out_of_memory, out_of_time, other_crash, memory_used, total_time, search_time, translation_time, reconstruction_time, reconstruction_time, plan_length, meta_plan_length, used_meta_actions, found_replacements, generated_replacements
 
 ## Fields
 * **name**: Name of runner, FD is default fast downward
 * **domain**: Name of domain
 * **problem**: Name of problem
 * **solved**: Whether the problem was solved
+* **valid_solution**: Whether the final solution is valid
 * **out_of_memory**: If the solver crash because of memory limit
 * **out_of_time**: If the solver ran out of time
 * **other_crash**: If the solver failed, for other reason than out_of_memory or out_of_time

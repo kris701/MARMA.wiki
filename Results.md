@@ -25,12 +25,4 @@ name, domain, problem, solved, valid_solution, out_of_memory, out_of_time, other
 If a value is not valid for a given row, it is N/A
 
 # Results
-FD vs FD on meta domain
-[results.csv](https://github.com/kris701/P9/files/13317183/results.csv)
-
-Macro Cache
-[results.csv](https://github.com/kris701/P9/files/13313201/results.csv)
-
-Lifted Cache
-[results.csv](https://github.com/kris701/P9/files/13316581/results.csv)
-
+[results.csv](https://github.com/kris701/P9/files/13323063/results.csv)

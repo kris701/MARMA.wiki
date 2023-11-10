@@ -1,6 +1,6 @@
 # Result Format
 ## Header
-name, domain, problem, solved, out_of_memory, out_of_time, other_crash, memory_used, total_time, search_time, translation_time, reconstruction_time, reconstruction_time, used_meta_actions, found_meta_actions, generated_meta_actions
+name, domain, problem, solved, out_of_memory, out_of_time, other_crash, memory_used, total_time, search_time, translation_time, reconstruction_time, reconstruction_time, used_meta_actions, found_replacements, generated_replacements
 
 ## Fields
 * **name**: Name of runner, FD is default fast downward

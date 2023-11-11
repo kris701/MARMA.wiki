@@ -1,12 +1,11 @@
 # Working Domains
 - [x] Blocksworld
-- [ ] Childsnack
-    - No macros generated
+- [X] Childsnack
 - [x] Ferry
 - [X] Floortile
 - [x] Miconic
 - [X] Rovers
 - [X] Satellite
 - [X] Sokoban
-- [ ] Spanner (Not checked)
-- [ ] Transport (Not checked)
+- [X] Spanner
+- [X] Transport

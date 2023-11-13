@@ -24,4 +24,8 @@
 ## PDDLSharp
 [results.csv](https://github.com/kris701/P9/files/13329327/results.csv)
 
+Cleaned:
+[meta.csv](https://github.com/kris701/P9/files/13332930/meta.csv)
+[norm.csv](https://github.com/kris701/P9/files/13332931/norm.csv)
+
 

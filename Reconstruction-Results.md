@@ -23,8 +23,11 @@
 ### Useful
 [results.csv](https://github.com/kris701/P9/files/13489475/results.csv)
 
-## PrePur - Precondition Purge
+## Precondition Purge
 [results.csv](https://github.com/kris701/MARMA/files/13514423/results.csv)
+
+## Predicate Greedy
+[results.csv](https://github.com/kris701/MARMA/files/13516913/results.csv)
 
 
 ## Old

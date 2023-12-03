@@ -24,11 +24,8 @@
 [results.csv](https://github.com/kris701/P9/files/13489475/results.csv)
 
 ## Precondition Purge
-[results.csv](https://github.com/kris701/MARMA/files/13514423/results.csv)
-
-### 1/360
-
-[results.csv](https://github.com/kris701/MARMA/files/13532462/results.csv)
+### 1/120
+[results.csv](https://github.com/kris701/MARMA/files/13538495/results.csv)
 
 ## Predicate Greedy
 [results.csv](https://github.com/kris701/MARMA/files/13516913/results.csv)

@@ -24,7 +24,7 @@
 [results.csv](https://github.com/kris701/P9/files/13489475/results.csv)
 
 ## Precondition Purge
-### 1/120
+### weak 1/120
 [results.csv](https://github.com/kris701/MARMA/files/13538495/results.csv)
 
 ## Predicate Greedy

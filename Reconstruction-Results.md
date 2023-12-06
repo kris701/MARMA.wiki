@@ -1,4 +1,14 @@
 # Result Format
+
+## Methods
+* `fast_downward`
+* `fast_downward_meta`
+* `meta_no_cache`
+* `meta_hashed`
+* `meta_lifted`
+* `meta_lifted_iterative`
+* `meta_lifted_iterative_no_cache`
+
 ## Fields
 * **name**: Name of runner
 * **domain**: Name of domain

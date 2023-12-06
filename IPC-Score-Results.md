@@ -1,7 +1,7 @@
 # Results Format
 
-* Name of the method
-* IPC score
+* Domains used
+* Score for each of the domains for a given method
 
 ```csv
 domain,method1,method2,...

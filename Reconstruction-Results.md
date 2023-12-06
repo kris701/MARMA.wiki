@@ -37,3 +37,5 @@
 ### Weak 1/120
 [results.csv](https://github.com/kris701/MARMA/files/13589069/results.csv)
 
+### Weak 5/120
+[results.csv](https://github.com/kris701/MARMA/files/13592093/results.csv)

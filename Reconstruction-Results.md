@@ -23,29 +23,6 @@
 * **legal_operator_count**: The number of applicable instantiations of macro actions, includes those of invalid meta plans. If it is equal to 'meta_actions_in_plan' it means the first applicable instantiation was correct each time. (In the case where everything was found in cache)
 
 # Results
-## CSM
-[results.csv](https://github.com/kris701/MARMA/files/13547702/results.csv)
-
 ## Precondition Purge
-### weak 1/120
-[results.csv](https://github.com/kris701/MARMA/files/13538495/results.csv)
-
-## Predicate Greedy
-[results.csv](https://github.com/kris701/MARMA/files/13516913/results.csv)
-
-
-## Old
-### CSM
-#### Useful
-[results.csv](https://github.com/kris701/P9/files/13423640/results.csv)
-
-[csm_useful_results.csv](https://github.com/kris701/P9/files/13402765/csm_useful_results.csv)
-
-[results.csv](https://github.com/kris701/P9/files/13370336/results.csv)
-
-
-### PDDLSHARP
-#### Useful
-[pddlsharp_useful_results.csv](https://github.com/kris701/P9/files/13402766/pddlsharp_useful_results.csv)
-
-[results.csv](https://github.com/kris701/P9/files/13374140/results.csv)
+### Weak 1/120
+[results.csv](https://github.com/kris701/MARMA/files/13578547/results.csv)

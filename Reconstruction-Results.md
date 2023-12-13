@@ -35,17 +35,6 @@
 # Results
 ## Precondition Purge
 ### Weak 1/120
-[results.csv](https://github.com/kris701/MARMA/files/13589069/results.csv)
-
 useful
-[results.csv](https://github.com/kris701/MARMA/files/13602374/results.csv)
-
-### Weak 5/120
-[results.csv](https://github.com/kris701/MARMA/files/13592093/results.csv)
-
-useful
-[results.csv](https://github.com/kris701/MARMA/files/13612943/results.csv)
-
-### Weak 15/360
-[results.csv](https://github.com/kris701/MARMA/files/13634323/results.csv)
+[results.csv](https://github.com/kris701/MARMA/files/13658090/results.csv)
 

@@ -11,4 +11,4 @@ domainName2,6,1,...
 ```
 
 # Results
-[ipc.csv](https://github.com/kris701/MARMA/files/13573791/ipc.csv)
+[IPC_results.csv](https://github.com/kris701/MARMA/files/13658300/IPC_results.csv)
